@@ -1,0 +1,10 @@
+{
+  "event_id": "00000000-0000-4000-8000-000000000001",
+  "workflow_run_id": "00000000-0000-4000-8000-000000000002",
+  "visit_id": "V008",
+  "customer_id": "C008",
+  "category": "synthetic_demo",
+  "reason": "Synthetic example: burning smell",
+  "priority": "urgent",
+  "resolution_status": "pending"
+}

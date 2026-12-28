@@ -1,0 +1,53 @@
+body,.stApp,button,input,textarea,[data-testid=stMarkdownContainer]{font-family:Inter,"Segoe UI",Arial,sans-serif}
+[data-testid=stHeader]{background:transparent;height:2.5rem;pointer-events:none}
+[data-testid=stHeader] button{pointer-events:auto}
+[data-testid=stMainBlockContainer]{padding:2.4rem 2.4rem 2rem;max-width:1680px}
+[data-testid=stSidebar]{min-width:244px;max-width:244px}
+[data-testid=stSidebarUserContent]{padding:0 16px 24px}
+[data-testid=stSidebarHeader]{height:32px}
+[data-testid=stSidebar] button{justify-content:flex-start;border:none;font-weight:500;min-height:42px;padding:0 12px;gap:10px}
+[data-testid=stSidebar] button[kind=secondary]{background:transparent;color:#c3cbdb}
+[data-testid=stSidebar] button[kind=secondary]:hover{background:#263248;color:white}
+[data-testid=stSidebar] button[kind=primary]{background:#4f46e5;color:white}
+[data-testid=stSidebar] [data-testid=stVerticalBlock]{gap:6px}
+[data-testid=stSidebar] button p{font-size:14px}
+[data-testid=stMain] [data-testid=stVerticalBlockBorderWrapper], [data-testid=stForm]{background:white}
+[data-testid=stMain] [class*="st-key-panel"]{background:white;padding:18px 21px;border:1px solid #e4e7ec;border-radius:15px;box-shadow:0 2px 4px #10182804}
+[data-testid=stMain] button{font-weight:600}
+[data-testid=stMain] button p{font-size:14px}
+[data-testid=stMain] button[kind=secondary]{background:#fff}
+.brand{display:flex;gap:11px;align-items:center;margin:0 6px 34px}
+.brand b{font-size:21px;letter-spacing:-.7px}
+.brand small{display:block;font-size:12px;color:#acb9d0}
+.mark{display:flex;align-items:center;justify-content:center;gap:3px;border-radius:12px;background:#5c54f2;width:39px;height:39px}
+.mark i{width:3px;background:white;border-radius:4px}
+.sidehead{color:#97a5be;font-size:10px;font-weight:700;letter-spacing:1.65px;margin:0 12px 9px}
+.connection{background:#182337;border:1px solid #2a374c;border-radius:12px;padding:15px;margin-top:42px;font-size:13px;color:#c4cee2;line-height:1.95}
+.connection b{color:white}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:7px}
+.title{font-size:28px;line-height:1.25;letter-spacing:-1px;font-weight:730}
+.muted,.sub{font-size:13px;color:#606d82;line-height:1.5}
+.sub{margin-top:5px}.heading{font-size:17px;font-weight:680;letter-spacing:-.35px}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.kpi{background:white;border:1px solid #e4e7ec;border-radius:14px;padding:16px;box-shadow:0 2px 4px #10182804}
+.num{font-size:26px;font-weight:700;letter-spacing:-.9px;line-height:1.3;margin-top:12px}
+.tile{display:grid;place-items:center;height:32px;width:32px;border-radius:9px}
+.kpi .muted{font-weight:550;font-size:12.5px;margin-top:3px}
+.pill{display:inline-block;border-radius:6px;padding:4px 8px;font-size:12px;font-weight:600;line-height:1.4}
+.ring{border-radius:50%;width:130px;height:130px;display:grid;place-items:center;flex-shrink:0}
+.hole{background:white;border-radius:50%;width:98px;height:98px;display:grid;place-content:center;text-align:center}
+.track{border-radius:30px;background:#edf0f6;height:9px;overflow:hidden;margin:6px 0 12px}
+.bar{height:100%;border-radius:30px;background:#635bfa}
+.row{padding:12px 0;border-top:1px solid #edf0f5;font-size:14px;overflow-wrap:anywhere}
+.grid{display:grid;gap:8px;align-items:stretch;font-size:13px;min-width:620px}
+.cell{border-radius:9px;padding:10px 12px;line-height:1.65;overflow-wrap:anywhere;border-left:3px solid}
+.cell small{display:block;font-size:12px}
+.tablewrap{overflow:auto}
+.data{border-collapse:collapse;width:100%;white-space:nowrap;font-size:13px}
+.data td,.data th{padding:11px;text-align:left;border-bottom:1px solid #edf0f6}
+.data th{background:#f7f9fc;color:#59667b;font-size:12px}
+.bubble{padding:10px 13px;margin:7px 0;border-radius:10px;background:#f3f5f9;max-width:90%;font-size:14px;overflow-wrap:anywhere}
+.mine{margin-left:auto;background:#eeedff;color:#3730a3}
+@media(max-width:1250px){.cards{grid-template-columns:repeat(3,1fr)}[data-testid=stMainBlockContainer]{padding:2rem 1.3rem}}
+@media(max-width:760px){.cards{grid-template-columns:repeat(2,1fr)}.title{font-size:23px}}
+[data-testid=stSidebarUserContent]{padding:0 !important}[data-testid=stSidebar] [data-testid=stSidebarContent]{padding:0 14px!important}[data-testid=stSidebar] [data-testid=stSidebarContent] > div{padding-left:0!important;padding-right:0!important}.brand{margin-left:2px}.mark{flex-shrink:0}

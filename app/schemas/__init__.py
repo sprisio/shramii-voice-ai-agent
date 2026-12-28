@@ -1,0 +1,1 @@
+"""Shramii schemas package."""

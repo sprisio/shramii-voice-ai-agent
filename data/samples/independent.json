@@ -1,0 +1,10 @@
+{
+  "cancellation": ["2"],
+  "rescheduling": ["3", "AC is leaking near Lotus Gate. Move to 16:00-18:00 tomorrow."],
+  "waiting_allocation": {"visit_id":"V001","turns":["2"],"waiting_ref":"W001","approved_slot":9},
+  "retry": ["7","1","AC not cooling, Lotus Gate, 9 to 11."],
+  "hindi": ["1","फ्रिज में पानी टपक रहा है, मंदिर के पास, सुबह नौ से ग्यारह बजे।"],
+  "hinglish": ["1","AC cooling nahi kar raha, Lotus Gate ke paas, 9 se 11 please."],
+  "known_faq": ["What are your appointment windows?"],
+  "unknown_faq": ["What will my exact final repair bill be?"]
+}

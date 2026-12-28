@@ -1,0 +1,191 @@
+[
+  {
+    "document_id": "general",
+    "category": "price",
+    "title": "General inspection",
+    "content": "General appliance inspection costs INR 299. This excludes repairs.",
+    "hi": "सामान्य जाँच का शुल्क INR 299 है। मरम्मत अलग है।",
+    "mixed": "General inspection ka charge INR 299 hai. Repair alag hai.",
+    "source": "Fictional Shramii demo tariff v1",
+    "appliance": "general",
+    "service": "inspection",
+    "pricing_type": "fixed",
+    "amount": 299,
+    "currency": "INR"
+  },
+  {
+    "document_id": "ac",
+    "category": "price",
+    "title": "Standard AC servicing",
+    "content": "Standard AC servicing costs INR 599. This excludes repairs.",
+    "hi": "एसी की सामान्य सर्विस का शुल्क INR 599 है। मरम्मत अलग है।",
+    "mixed": "Standard AC service ka charge INR 599 hai. Repair alag hai.",
+    "source": "Fictional Shramii demo tariff v1",
+    "appliance": "ac",
+    "service": "servicing",
+    "pricing_type": "fixed",
+    "amount": 599,
+    "currency": "INR"
+  },
+  {
+    "document_id": "washer",
+    "category": "price",
+    "title": "Washing machine inspection",
+    "content": "Washing machine inspection costs INR 349. This excludes repairs.",
+    "hi": "वॉशिंग मशीन की जाँच का शुल्क INR 349 है। मरम्मत अलग है।",
+    "mixed": "Washing machine ki checking INR 349 hai. Repair alag hai.",
+    "source": "Fictional Shramii demo tariff v1",
+    "appliance": "washer",
+    "service": "inspection",
+    "pricing_type": "fixed",
+    "amount": 349,
+    "currency": "INR"
+  },
+  {
+    "document_id": "fridge",
+    "category": "price",
+    "title": "Refrigerator inspection",
+    "content": "Refrigerator inspection costs INR 399. This excludes repairs.",
+    "hi": "फ्रिज की जाँच का शुल्क INR 399 है। मरम्मत अलग है।",
+    "mixed": "Fridge ki checking ka charge INR 399 hai. Repair alag hai.",
+    "source": "Fictional Shramii demo tariff v1",
+    "appliance": "fridge",
+    "service": "inspection",
+    "pricing_type": "fixed",
+    "amount": 399,
+    "currency": "INR"
+  },
+  {
+    "document_id": "microwave",
+    "category": "price",
+    "title": "Microwave inspection",
+    "content": "Microwave inspection costs INR 249. This excludes repairs.",
+    "hi": "माइक्रोवेव की जाँच का शुल्क INR 249 है। मरम्मत अलग है।",
+    "mixed": "Microwave ki checking INR 249 hai. Repair alag hai.",
+    "source": "Fictional Shramii demo tariff v1",
+    "appliance": "microwave",
+    "service": "inspection",
+    "pricing_type": "fixed",
+    "amount": 249,
+    "currency": "INR"
+  },
+  {
+    "document_id": "repair",
+    "category": "policy",
+    "title": "Final repair cost",
+    "content": "The final repair cost is unknown before diagnosis. Inspection and servicing fees are separate.",
+    "hi": "जाँच से पहले मरम्मत की कुल कीमत तय नहीं है।",
+    "mixed": "Diagnosis se pehle repair ka total kharcha pata nahi hai.",
+    "source": "Fictional Shramii demo FAQ v1",
+    "pricing_type": "diagnosis"
+  },
+  {
+    "document_id": "parts",
+    "category": "policy",
+    "title": "Spare parts and replacement cost",
+    "content": "Compressor, motor and circuit board replacements require diagnosis. No parts prices are listed.",
+    "hi": "कंप्रेसर, मोटर और बोर्ड की कीमत जाँच के बाद ही पता चलेगी।",
+    "mixed": "Compressor, motor aur board ka price diagnosis ke baad pata chalega.",
+    "source": "Fictional Shramii demo FAQ v1",
+    "pricing_type": "diagnosis"
+  },
+  {
+    "document_id": "windows",
+    "category": "policy",
+    "title": "Appointment time slots",
+    "content": "Visit windows are 09:00-11:00, 11:00-13:00, 14:00-16:00 and 16:00-18:00 IST. Availability varies.",
+    "hi": "विज़िट के समय 09:00-11:00, 11:00-13:00, 14:00-16:00 और 16:00-18:00 हैं। उपलब्धता अलग हो सकती है।",
+    "mixed": "Visit slots 09:00-11:00, 11:00-13:00, 14:00-16:00 aur 16:00-18:00 IST hain. Availability check karni hogi.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "confirm",
+    "category": "policy",
+    "title": "How to confirm a visit",
+    "content": "Press 1 to confirm your visit, then provide the repair details.",
+    "hi": "विज़िट की पुष्टि के लिए 1 दबाएँ और विवरण दें।",
+    "mixed": "Visit confirm karne ke liye 1 dabayein aur details dein.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "cancel",
+    "category": "policy",
+    "title": "How to cancel an appointment",
+    "content": "Press 2 to request cancellation. The booking stays in place until the request is processed.",
+    "hi": "रद्द करने का अनुरोध भेजने के लिए 2 दबाएँ। प्रक्रिया पूरी होने तक बुकिंग बनी रहेगी।",
+    "mixed": "Cancel request ke liye 2 dabayein. Process hone tak booking rahegi.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "move",
+    "category": "policy",
+    "title": "How to reschedule a visit",
+    "content": "Press 3 to request rescheduling. Give a preferred window. The original slot stays reserved until a move is confirmed.",
+    "hi": "समय बदलने के लिए 3 दबाएँ और पसंद का समय बताएँ। पुष्टि तक पुराना समय सुरक्षित है।",
+    "mixed": "Visit reschedule karne ke liye 3 dabayein aur preferred slot batayein. Confirmation tak purana slot rahega.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "home",
+    "category": "policy",
+    "title": "Being at home",
+    "content": "Someone needs to be home to let the technician in during the agreed window.",
+    "hi": "तय समय पर तकनीशियन को अंदर आने देने के लिए किसी का घर पर होना ज़रूरी है।",
+    "mixed": "Technician ko andar aane dene ke liye kisi ko ghar par hona chahiye.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "identity",
+    "category": "policy",
+    "title": "Technician identification",
+    "content": "Ask the technician to show a service badge and check the visit reference before entry.",
+    "hi": "तकनीशियन का बैज और विज़िट का नंबर जाँचें।",
+    "mixed": "Technician ka badge aur visit reference check karein.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "landmark",
+    "category": "policy",
+    "title": "What landmark to provide",
+    "content": "Give a nearby public landmark such as a bank or temple to help locate your address.",
+    "hi": "पता ढूँढने के लिए पास के बैंक या मंदिर जैसी पहचान बताएँ।",
+    "mixed": "Address ke liye paas ka landmark jaise bank ya mandir batayein.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "support",
+    "category": "policy",
+    "title": "Human assistance",
+    "content": "Ask for a support person if the automated conversation cannot resolve your question.",
+    "hi": "सवाल हल न हो तो सहायता के लिए किसी कर्मचारी से बात करने को कहें।",
+    "mixed": "Agar sawal solve na ho to support person se baat karne ko kahein.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "stop",
+    "category": "policy",
+    "title": "How to stop calls",
+    "content": "Say 'Do not call me again' to stop calls. Your booking is separate.",
+    "hi": "कॉल रोकने के लिए कहें ‘मुझे दोबारा कॉल मत करना’। बुकिंग अलग है।",
+    "mixed": "Calls rokne ke liye ‘Mujhe dobara call mat karna’ kahein. Booking alag hai.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "details",
+    "category": "policy",
+    "title": "Required visit information",
+    "content": "Provide the appliance problem, a nearby landmark and your preferred appointment window.",
+    "hi": "उपकरण की समस्या, पास की पहचान और पसंद का समय बताएँ।",
+    "mixed": "Appliance ki problem, nearby landmark aur preferred time slot batayein.",
+    "source": "Fictional Shramii demo FAQ v1"
+  },
+  {
+    "document_id": "missed",
+    "category": "policy",
+    "title": "Missed confirmation calls",
+    "content": "A missed call alone does not cancel your booking. Follow-up may be needed.",
+    "hi": "कॉल छूटने से बुकिंग अपने आप रद्द नहीं होती।",
+    "mixed": "Missed call se booking apne aap cancel nahi hoti.",
+    "source": "Fictional Shramii demo FAQ v1"
+  }
+]

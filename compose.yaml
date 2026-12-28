@@ -1,0 +1,32 @@
+name: shramii_coord23
+services:
+  postgres:
+    # PostgreSQL 16.16
+    image: postgres@sha256:8c56a5f8982cf54400049fdfa1887ac6c3894f9a3c2e1c96646a69a7b9751084
+    environment:
+      POSTGRES_USER: coordinator
+      POSTGRES_DB: shramii
+      POSTGRES_PASSWORD: ${COORD_PG_PASSWORD:?Generate project credentials first}
+    ports: ["127.0.0.1:${COORD_PG_PORT:-56438}:5432"]
+    volumes: ["pg:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U coordinator -d shramii"]
+      interval: 5s
+      timeout: 4s
+      retries: 15
+  mongo:
+    # MongoDB 7.0.50
+    image: mongo@sha256:2e7d41a1f44c2298ee549ab9be485f1e09fc80864b39d55b2a738d7bd8651208
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: coordinator
+      MONGO_INITDB_ROOT_PASSWORD: ${COORD_MONGO_PASSWORD:?Generate project credentials first}
+    ports: ["127.0.0.1:${COORD_MONGO_PORT:-58018}:27017"]
+    volumes: ["mongo:/data/db"]
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "quit(db.adminCommand('ping').ok ? 0 : 1)"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+volumes:
+  pg:
+  mongo:

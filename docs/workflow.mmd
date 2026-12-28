@@ -1,0 +1,52 @@
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	load_visit(load_visit)
+	calling_agent(calling_agent)
+	customer_input(customer_input)
+	detail_agent(detail_agent)
+	rag(rag)
+	decision_agent(decision_agent)
+	human_review(human_review)
+	alternative_approval(alternative_approval)
+	apply_resolution(apply_resolution)
+	failure(failure)
+	finalize(finalize)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> load_visit;
+	alternative_approval -.-> apply_resolution;
+	alternative_approval -.-> failure;
+	apply_resolution -.-> failure;
+	apply_resolution -.-> finalize;
+	apply_resolution -.-> human_review;
+	calling_agent -.-> customer_input;
+	calling_agent -.-> decision_agent;
+	calling_agent -.-> failure;
+	customer_input -.-> calling_agent;
+	customer_input -.-> detail_agent;
+	customer_input -.-> failure;
+	decision_agent -.-> alternative_approval;
+	decision_agent -.-> failure;
+	decision_agent -.-> finalize;
+	decision_agent -.-> human_review;
+	detail_agent -.-> customer_input;
+	detail_agent -.-> decision_agent;
+	detail_agent -.-> failure;
+	detail_agent -.-> rag;
+	human_review -.-> apply_resolution;
+	human_review -.-> failure;
+	load_visit -.-> calling_agent;
+	load_visit -.-> failure;
+	rag -.-> customer_input;
+	rag -.-> decision_agent;
+	rag -.-> failure;
+	failure --> __end__;
+	finalize --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+

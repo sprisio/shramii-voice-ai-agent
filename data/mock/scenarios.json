@@ -1,0 +1,12 @@
+{
+  "C001": ["1", "My AC is not cooling. Near Lotus Gate, 9 to 11 tomorrow."],
+  "C002": ["1", "फ्रिज ठंडा नहीं कर रहा है। ब्लू मंदिर के पास, सुबह नौ से ग्यारह बजे।"],
+  "C003": ["7"],
+  "C004": [null],
+  "C005": ["1", "Actually, I will not be home."],
+  "C006": ["1", "Come sometime after lunch, maybe."],
+  "C007": ["3", "Washer won't drain. Amber Mall. Please move to 09:00-11:00 tomorrow."],
+  "C008": ["1", "There is a burning smell from the refrigerator."],
+  "C009": ["1", "How much will the repair cost?"],
+  "C010": ["Do not call me again."]
+}

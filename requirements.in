@@ -1,0 +1,31 @@
+# Windows x64, Python 3.11. Resolve before updating requirements.txt.
+fastapi
+uvicorn
+pydantic>=2
+pydantic-settings
+python-dotenv
+tzdata
+sqlalchemy>=2
+psycopg[binary]
+pymongo
+alembic
+langchain>=1
+langchain-core>=1
+langchain-google-genai
+langgraph>=1
+langgraph-checkpoint-postgres
+langsmith
+
+# Local CPU retrieval (Windows x64)
+faiss-cpu
+sentence-transformers
+torch
+numpy
+requests
+streamlit==1.69.0
+
+# Development
+pytest
+pytest-cov
+httpx
+ruff

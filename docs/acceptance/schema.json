@@ -1,0 +1,104 @@
+{
+  "columns": {
+    "alembic_version": {
+      "version_num": "VARCHAR(32)"
+    },
+    "customers": {
+      "id": "VARCHAR",
+      "name": "VARCHAR",
+      "contact": "VARCHAR",
+      "address": "VARCHAR",
+      "language": "VARCHAR",
+      "do_not_call": "BOOLEAN",
+      "updated_at": "TIMESTAMP",
+      "created_at": "TIMESTAMP"
+    },
+    "visits": {
+      "id": "VARCHAR",
+      "customer_id": "VARCHAR",
+      "appliance": "VARCHAR",
+      "problem": "VARCHAR",
+      "landmark": "VARCHAR",
+      "visit_date": "DATE",
+      "preferred_slot": "INTEGER",
+      "status": "VARCHAR",
+      "priority": "VARCHAR",
+      "version": "INTEGER",
+      "updated_at": "TIMESTAMP",
+      "created_at": "TIMESTAMP"
+    },
+    "assignments": {
+      "id": "UUID",
+      "visit_id": "VARCHAR",
+      "technician_id": "VARCHAR",
+      "slot_id": "INTEGER",
+      "business_date": "DATE",
+      "status": "VARCHAR",
+      "source": "VARCHAR",
+      "updated_at": "TIMESTAMP",
+      "created_at": "TIMESTAMP"
+    },
+    "technicians": {
+      "id": "VARCHAR",
+      "name": "VARCHAR",
+      "active": "BOOLEAN",
+      "updated_at": "TIMESTAMP",
+      "created_at": "TIMESTAMP"
+    },
+    "call_responses": {
+      "id": "UUID",
+      "visit_id": "VARCHAR",
+      "workflow_run_id": "UUID",
+      "attempt_number": "INTEGER",
+      "raw_key": "VARCHAR",
+      "response": "VARCHAR",
+      "outcome": "VARCHAR",
+      "created_at": "TIMESTAMP"
+    },
+    "operation_receipts": {
+      "id": "VARCHAR",
+      "category": "VARCHAR",
+      "visit_id": "VARCHAR",
+      "payload": "JSONB",
+      "result": "JSONB",
+      "created_at": "TIMESTAMP"
+    },
+    "waiting_list": {
+      "customer_id": "VARCHAR",
+      "appliance": "VARCHAR",
+      "problem": "VARCHAR",
+      "eligible_date": "DATE",
+      "position": "INTEGER",
+      "status": "VARCHAR",
+      "allocated_visit": "VARCHAR",
+      "updated_at": "TIMESTAMP",
+      "created_at": "TIMESTAMP"
+    },
+    "waiting_windows": {
+      "customer_id": "VARCHAR",
+      "slot_id": "INTEGER"
+    },
+    "schedule_slots": {
+      "id": "INTEGER",
+      "starts": "TIME",
+      "ends": "TIME",
+      "label": "VARCHAR"
+    }
+  },
+  "allocations": [
+    {
+      "_id": "44ab85c5-ea69-56c9-946e-91095a4fd77a",
+      "workflow_run_id": "df94df63-8b18-5097-b301-715e7c9c7f92",
+      "visit_id": "WV-df94df638b185097b301715e7c9c7f92",
+      "customer_id": "W001",
+      "reason": "WV-df94df638b185097b301715e7c9c7f92 · Earliest eligible waiting customer approved this released window"
+    },
+    {
+      "_id": "ed2bb8cc-effc-5384-a7c3-28574b180acd",
+      "workflow_run_id": "f8d00d5e-351d-52d9-a0e2-289cc0f2b698",
+      "visit_id": "WV-f8d00d5e351d52d9a0e2289cc0f2b698",
+      "customer_id": "W002",
+      "reason": "WV-f8d00d5e351d52d9a0e2289cc0f2b698 · Earliest eligible waiting customer approved this released window"
+    }
+  ]
+}

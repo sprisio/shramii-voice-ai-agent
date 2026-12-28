@@ -1,0 +1,334 @@
+[
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "What is the AC servicing charge?",
+    "expected": "ac",
+    "expected_amount": 599
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "How much is a general inspection?",
+    "expected": "general",
+    "expected_amount": 299
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "How do I cancel my visit?",
+    "expected": "cancel"
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "Which appointment windows do you offer?",
+    "expected": "windows"
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "What is the refrigerator inspection fee?",
+    "expected": "fridge",
+    "expected_amount": 399
+  },
+  {
+    "split": "calibration",
+    "language": "hi",
+    "question": "वॉशिंग मशीन की जाँच का कितना शुल्क है?",
+    "expected": "washer",
+    "expected_amount": 349
+  },
+  {
+    "split": "calibration",
+    "language": "hi",
+    "question": "माइक्रोवेव की जांच कितने में होगी?",
+    "expected": "microwave",
+    "expected_amount": 249
+  },
+  {
+    "split": "calibration",
+    "language": "hi",
+    "question": "मैं समय कैसे बदल सकता हूँ?",
+    "expected": "move"
+  },
+  {
+    "split": "calibration",
+    "language": "hi",
+    "question": "एसी सर्विस के कितने पैसे लगेंगे?",
+    "expected": "ac",
+    "expected_amount": 599
+  },
+  {
+    "split": "calibration",
+    "language": "mixed",
+    "question": "Fridge ki checking ka charge kya hai?",
+    "expected": "fridge",
+    "expected_amount": 399
+  },
+  {
+    "split": "calibration",
+    "language": "mixed",
+    "question": "Visit confirm kaise karu?",
+    "expected": "confirm"
+  },
+  {
+    "split": "calibration",
+    "language": "mixed",
+    "question": "Washing machine inspection kitne ka hai?",
+    "expected": "washer",
+    "expected_amount": 349
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "How much will the repair cost?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "How much is the inspection?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "How much for refrigerator compressor replacement?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "What is the cost of dishwasher inspection?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "en",
+    "question": "Will you arrive at exactly 3 pm?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "hi",
+    "question": "मरम्मत की कुल कीमत क्या है?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "hi",
+    "question": "मोटर बदलने में कितना खर्च होगा?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "hi",
+    "question": "मौसम कैसा है?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "mixed",
+    "question": "AC gas refill ka price kya hai?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "mixed",
+    "question": "Kitna lagega?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "mixed",
+    "question": "Fridge repair ka total charge kya hai?",
+    "expected": null
+  },
+  {
+    "split": "calibration",
+    "language": "mixed",
+    "question": "Cricket score batao",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "How much does standard air conditioner service cost?",
+    "expected": "ac",
+    "expected_amount": 599
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "What do you charge to inspect my washing machine?",
+    "expected": "washer",
+    "expected_amount": 349
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "How can I reschedule an appointment?",
+    "expected": "move"
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "How do I identify the technician?",
+    "expected": "identity"
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "Does someone have to be at home?",
+    "expected": "home"
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "What happens if I miss the call?",
+    "expected": "missed"
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "फ्रिज की जाँच की फीस कितनी है?",
+    "expected": "fridge",
+    "expected_amount": 399
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "सामान्य निरीक्षण का शुल्क बताइए",
+    "expected": "general",
+    "expected_amount": 299
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "विज़िट की पुष्टि कैसे करूँ?",
+    "expected": "confirm"
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "अपॉइंटमेंट रद्द कैसे करूँ?",
+    "expected": "cancel"
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "घर की पहचान के लिए क्या बताना होगा?",
+    "expected": "landmark"
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "Microwave ki checking kitne ki hai?",
+    "expected": "microwave",
+    "expected_amount": 249
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "AC servicing ka price batao",
+    "expected": "ac",
+    "expected_amount": 599
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "Appointment ke time slots kya hain?",
+    "expected": "windows"
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "Human support se kaise baat karun?",
+    "expected": "support"
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "Visit ke liye kya details chahiye?",
+    "expected": "details"
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "How much will fixing my washing machine cost?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "What is the AC inspection charge?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "How much to install a microwave?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "Is AC servicing free under warranty?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "en",
+    "question": "Who won the election?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "एसी का कंप्रेसर बदलने का रेट कितना है?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "फ्रिज ठीक करने में कितना खर्च आएगा?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "कितना पैसा लगेगा?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "hi",
+    "question": "क्या आप टीवी की जाँच करते हैं?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "Repair ka kharcha kitna hoga?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "Circuit board replacement price kya hai?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "AC ya fridge inspection cost?",
+    "expected": null
+  },
+  {
+    "split": "held_out",
+    "language": "mixed",
+    "question": "Pizza delivery ka time kya hai?",
+    "expected": null
+  }
+]
